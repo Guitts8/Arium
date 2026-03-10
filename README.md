@@ -1,36 +1,68 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Arium Landing Page
 
-## Getting Started
+Welcome to **Arium**.
 
-First, run the development server:
+This project is the official landing page developed for **Arium**, a company focused on smart home and connected home solutions.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+The landing page was designed to present Arium's services, technologies, and value proposition in a modern and visually engaging way. The goal of the project is to communicate the benefits of smart home automation and demonstrate how connected technologies can improve comfort, efficiency, and everyday living.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+The website provides a clean and responsive interface optimized for both desktop and mobile devices.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+---
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Features
 
-## Learn More
+- Modern and responsive landing page
+- Presentation of smart home solutions
+- Clean and professional visual design
+- Sections highlighting services and technologies
+- Mobile-friendly layout
+- Optimized user experience for marketing and presentation
 
-To learn more about Next.js, take a look at the following resources:
+---
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Project Status
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+✅ **Completed**
 
-## Deploy on Vercel
+The landing page has been fully developed and serves as the public presentation of Arium's smart home solutions.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Future updates may include design improvements, additional content sections, and integration with new services.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+
+## Architecture
+
+The project is structured as a modern web interface designed to present the company's smart home solutions clearly and effectively.
+
+**Frontend**
+
+Responsible for the user interface, layout, responsiveness, and visual presentation of the platform.
+
+**Content Structure**
+
+Organized sections presenting the company's services, technology solutions, and the advantages of smart home automation.
+
+---
+
+## Goal
+
+The goal of the **Arium Landing Page** is to introduce Arium's smart home solutions and communicate the value of connected home technologies through a modern and professional web presence.
+
+---
+
+## Future Improvements
+
+Possible improvements for future versions include:
+
+- Expanded presentation of services and solutions
+- Interactive demonstrations of smart home technologies
+- Integration with customer contact and lead systems
+- Additional visual elements and animations
+- SEO improvements and performance optimizations
+
+---
+
+## Project Vision
+
+The landing page represents the digital presence of **Arium** and serves as the foundation for presenting the company's smart home ecosystem and technological solutions.
